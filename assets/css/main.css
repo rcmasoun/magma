@@ -5748,7 +5748,6 @@ section,
     justify-content: center;
   }
 }
-
 /*--------------------------------------------------------------
 # Foundry / Manufacturing Process Section
 --------------------------------------------------------------*/
@@ -5918,60 +5917,6 @@ section,
   }
 }
 
-/*--------------------------------------------------------------
-# Responsive fixes
---------------------------------------------------------------*/
-img, video, iframe { max-width: 100%; }
-img { height: auto; }
-
-/* Logos */
-.header .header-inner .logo-wrap img.site-logo { width: clamp(110px, 30vw, 150px); max-height: none; margin: 0; }
-.footer .footer-logo { width: min(220px, 100%); }
-
-/* About video (was fixed at 650x500) */
-.about .about-img video { display: block; width: 100%; height: auto; aspect-ratio: 13 / 10; object-fit: cover; }
-
-/* Hero: height grows with the text so nothing gets cut off */
-.blog-hero .blog-hero-item { display: flex; align-items: center; height: 100%; min-height: clamp(480px, 80vh, 860px); }
-.blog-hero .blog-hero-item img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-.blog-hero .blog-hero-content { position: relative; top: auto; left: auto; transform: none; overflow-wrap: break-word; }
-.blog-hero .blog-hero-content h1 { font-size: clamp(26px, 1.2rem + 2.4vw, 48px); }
-@media (min-width: 1400px) {
-  .blog-hero .blog-hero-content { padding-left: max(60px, calc((100vw - 1320px) / 2 + 12px)); }
-}
-@media (max-width: 767px) {
-  .blog-hero .blog-hero-content { padding: 40px 20px; }
-  .blog-hero .blog-hero-content .description { font-size: 15px; line-height: 1.6; margin-bottom: 20px; }
-  .blog-hero .blog-hero-content .meta { margin-bottom: 18px; }
-}
-/* Short screens (phones held sideways) */
-@media (max-height: 500px) {
-  .blog-hero .blog-hero-item { min-height: 100vh; }
-  .blog-hero .blog-hero-content .description { display: none; }
-}
-
-/* Header and mobile menu */
-@media (max-width: 1199px) {
-  .header .header-inner { column-gap: 12px; }
-  .header .header-inner .navmenu { display: flex; justify-content: flex-end; }
-  .mobile-nav-active .header .header-inner .navmenu { display: block; }
-  .navmenu a, .navmenu a:focus { white-space: normal; }
-  .navmenu a i, .navmenu a:focus i { flex-shrink: 0; }
-  .navmenu .dropdown ul { margin: 10px; }
-}
-
-/* Section titles: stop the large background text wrapping onto the heading */
-.section-title span { font-size: clamp(20px, 6.5vw, 52px); white-space: nowrap; }
-.section-title h2 { font-size: clamp(22px, 1rem + 2vw, 32px); }
-
-/* Foundry photos */
-.foundry .foundry-photo:only-child { grid-column: 1 / -1; }
-@media (max-width: 575px) {
-  .foundry .step-images { grid-template-columns: 1fr; }
-  .foundry-lightbox { padding: 72px 12px; }
-  .foundry-lightbox .lb-prev { top: auto; bottom: 16px; left: calc(50% - 58px); transform: none; }
-  .foundry-lightbox .lb-next { top: auto; bottom: 16px; right: calc(50% - 58px); transform: none; }
-}
 
 /* Footer */
 @media (max-width: 767px) {
