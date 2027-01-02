@@ -1,10 +1,4 @@
-/**
-* Template Name: Story
-* Template URL: https://bootstrapmade.com/story-bootstrap-blog-template/
-* Updated: Aug 11 2025 with Bootstrap v5.3.7
-* Author: BootstrapMade.com
-* License: https://bootstrapmade.com/license/
-*/
+
 
 /* Site search: shows matching pages first, opens one only when it is chosen.
    To add a page, copy a line below: [title, type, link, extra keywords] */
