@@ -6014,3 +6014,20 @@ section,
   .blog-hero .blog-hero-slider .swiper-button-prev { left: 8px; }
   .blog-hero .blog-hero-slider .swiper-button-next { right: 8px; }
 }
+/* Very wide screens: scale the content up with the screen */
+:root { --wide: 1; }
+@media (min-width: 1900px) { :root { --wide: 1.3; } }
+@media (min-width: 2500px) { :root { --wide: 1.7; } }
+@media (min-width: 3200px) { :root { --wide: 2.15; } }
+@media (min-width: 3800px) { :root { --wide: 2.6; } }
+@media (min-width: 5000px) { :root { --wide: 3.4; } }
+@media (min-width: 6400px) { :root { --wide: 4.3; } }
+@media (min-width: 1900px) {
+  .container, .icon-bar, .scroll-top { zoom: var(--wide); }
+  /* keep the banner at a sensible shape instead of stretching and cropping it */
+  .blog-hero .blog-hero-slider { max-width: calc(190vh * 2.4); margin-inline: auto; }
+  .blog-hero .blog-hero-slider .blog-hero-content { max-width: none; padding-left: max(calc(80px * var(--wide)), calc((100% - 1296px * var(--wide)) / 2)); }
+  .blog-hero .blog-hero-content > * { zoom: var(--wide); max-width: 600px; }
+  .blog-hero .blog-hero-content > .category, .blog-hero .blog-hero-content > .read-more { max-width: max-content; }
+  .blog-hero .blog-hero-slider .swiper-button-prev, .blog-hero .blog-hero-slider .swiper-button-next { zoom: var(--wide); }
+}
